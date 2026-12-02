@@ -1,0 +1,7 @@
+# Echte Geschäftsdaten nie hochladen
+daten/
+*.pdf
+ausgabe/
+.venv/
+__pycache__/
+.DS_Store
